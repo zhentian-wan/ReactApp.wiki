@@ -114,3 +114,12 @@ var AddNote = React.createClass({
 
 module.exports = AddNote;
 ```
+
+Profile.js defines all the staff related to Notes.
+```js
+                    <Notes
+                        username={username}
+                        notes={this.state.notes}
+                        addNote={this.handleAddNote}/>
+```
+Including notes and addNote function. Then notes passed to NoteList to display, addNote passed to AddNote.js to display and handle the addNote function.
