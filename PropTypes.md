@@ -1,7 +1,15 @@
 PropTypes can define state from the parent compoenents.
 
+Parent:
 ```js
+                    <Notes
+                        username={username}
+                        notes={this.state.notes}
+                        addNote={this.handleAddNote}/>
+```
 
+Child:
+```js
 var React = require('react'),
     Router = require('react-router'),
     NoteList = require('./Noteslist'),
