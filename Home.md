@@ -4,5 +4,5 @@
 * [Using React Route](https://github.com/zhentian-wan/ReactApp/wiki/Using-React-router)
 * [State, Props](https://github.com/zhentian-wan/ReactApp/wiki/State,-Props)
 * [ReactFire](https://github.com/zhentian-wan/ReactApp/wiki/ReactFire)
-* [PropTypes]()
+* [PropTypes](https://github.com/zhentian-wan/ReactApp/wiki/PropTypes)
 * [Managing state in Child Componenet]()
